@@ -10,9 +10,9 @@ I'm a second-year Robotics & AI student and a member of the **Society of Intelli
 
 | Project | What it does | Tech |
 |---|---|---|
-| [AccessX](https://github.com/nsingh24052006-del/AccessX) | RFID smart door access system with LCD status display and servo-controlled locking | ESP32, RC522, Arduino, C++ |
-| [FocusTracker-Pro](https://github.com/nsingh24052006-del/FocusTracker-Pro) | Desktop productivity app for focus sessions, goals, analytics, assignments, attendance, CGPA, fitness, and study tracking | Electron, React, TypeScript, Tailwind CSS |
-| [Hand-Gesture-Robo-Car](https://github.com/nsingh24052006-del/Hand-Gesture-Robo-Car) | Robotic car controlled by hand tilt, read by an MPU6050 accelerometer/gyroscope | Arduino, MPU6050, Motor Driver, C++ |
+| [AccessX](https://github.com/narayansingh-robotics/AccessX) | RFID smart door access system with LCD status display and servo-controlled locking | ESP32, RC522, Arduino, C++ |
+| [FocusTracker-Pro](https://github.com/narayansingh-robotics/FocusTracker-Pro) | Desktop productivity app for focus sessions, goals, analytics, assignments, attendance, CGPA, fitness, and study tracking | Electron, React, TypeScript, Tailwind CSS |
+| [Hand-Gesture-Robo-Car](https://github.com/narayansingh-robotics/Hand-Gesture-Robo-Car) | Robotic car controlled by hand tilt, read by an MPU6050 accelerometer/gyroscope | Arduino, MPU6050, Motor Driver, C++ |
 
 ## Currently Building
 
@@ -41,6 +41,6 @@ I'm actively interested in internship opportunities in:
 ## Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/narayansingh-robotics
-- GitHub: https://github.com/nsingh24052006-del
+- GitHub: https://github.com/narayansingh-robotics
 
 > I enjoy building systems that connect hardware, software, and intelligent decision-making to solve real-world problems.
